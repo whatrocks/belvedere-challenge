@@ -2,9 +2,10 @@
   "name": "belvedere-challenge",
   "version": "0.0.1",
   "description": "race website for Belvedere Challenge",
-  "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "syte serve",
+    "build": "syte build",
+    "images": "scripts/optimize-images.sh"
   },
   "repository": {
     "type": "git",
