@@ -1,13 +1,23 @@
 <!DOCTYPE html>
 <html lang="en-us">
   <head>
+    <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title><%= title %></title>
+    <meta name="description" content="The Belvedere Challenge is a fun run up and down every public lane and secret stairway on Belvedere Island and Corinthian Island in Belvedere, California. Anyone can join!">
+    <link rel="canonical" href="https://belvederechallenge.com/">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://belvederechallenge.com/">
+    <meta property="og:title" content="<%= title %>">
+    <meta property="og:description" content="A fun run up and down every public lane and secret stairway in Belvedere, California. Anyone can join!">
+    <meta property="og:image" content="https://belvederechallenge.com/img/bc-1/start.jpeg">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Alata&family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
     <link href="<%= pathTo("app.css") %>" rel="stylesheet">
-    <link rel="icon" href="<%= pathTo("favicon.ico") %>" />
+    <link rel="icon" href="<%= pathTo("favicon.ico") %>" sizes="any">
+    <link rel="apple-touch-icon" href="<%= pathTo("apple-touch-icon.png") %>">
   </head>
   <body>
     <%- body %>
