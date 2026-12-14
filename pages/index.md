@@ -6,6 +6,10 @@ title: Belvedere Challenge
   <img src="/img/logo.png" width="200"/>
 </p>
 
+<div class="marquee">
+  <span>Save the date: Belvedere Challenge V is Saturday, Feb 27th, 2027! Sign-up details coming soon.</span>
+</div>
+
 <main class="content">
 
 The Belvedere Challenge is a race celebrating the public lanes (aka "secret stairways") of Belvedere, California. The Belvedere Challenge traverses every single publicly-accessible two-way lane on Belvedere Island and Corinthian Island! Anyone can join!
@@ -23,6 +27,12 @@ The Belvedere Challenge is a race celebrating the public lanes (aka "secret stai
 # Races
 
 <div class="image-grid"></div>
+
+## B.C. V (Feb. 27, 2027)
+
+Save the date! Belvedere Challenge V is Saturday, Feb. 27th, 2027. Sign-up details coming soon.
+
+---
 
 ## B.C. IV (Feb. 7, 2026)
 
